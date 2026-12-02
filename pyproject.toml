@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-foxapis"
+version = "1.0.0"
+description = "FoxAPIs people and company intelligence as LangChain tools: enrich a person, find a work email, search the UK company register."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["langchain-core>=0.3.0"]
+keywords = ["langchain", "foxapis", "tools", "people", "company", "due-diligence", "mcp"]
+
+[project.urls]
+Homepage = "https://foxapis.com/docs/"
+Repository = "https://github.com/OsakaSaul/langchain-foxapis"
+
+[tool.setuptools]
+packages = ["langchain_foxapis"]
