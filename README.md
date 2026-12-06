@@ -21,3 +21,7 @@ Tools: `foxapis_enrich_person`, `foxapis_find_email`, `foxapis_uk_company_search
 Tested with `python test_foxapis.py` against a local fake server using the real `langchain-core` (no key, no credits). Not tested against the live API in this package's own tests. Python 3.9 or newer, standard library plus `langchain-core`.
 
 MIT license.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
